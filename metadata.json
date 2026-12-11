@@ -1,0 +1,6 @@
+{
+  "name": "Ashish Garden",
+  "description": "Marriage lawn, banquet hall, and AC guest rooms in Pragati Vihar Colony, Chandausi. Bookings from ₹39,500 for up to 700 seated or 800 floating guests with 100+ car parking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
